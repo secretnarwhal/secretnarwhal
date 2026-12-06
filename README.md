@@ -2,7 +2,7 @@
 
 systems engineer at springup solutions, mostly remote. i ship whole products end to end. all of it runs on a server i look after myself.
 
-arch + hyprland, nvim larper. portfolio at **[ryandu.dev](https://ryandu.dev)**.
+arch + hyprland, nvim user. portfolio at **[ryandu.dev](https://ryandu.dev)**.
 
 ## things i've built
 
