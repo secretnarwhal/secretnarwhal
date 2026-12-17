@@ -2,7 +2,7 @@
 
 systems engineer at springup solutions, mostly remote. i ship whole products end to end. all of it runs on a server i look after myself.
 
-arch + hyprland, nvim user. portfolio at **[ryandu.dev](https://ryandu.dev)**.
+arch + hyprland, nvim user.
 
 ## things i've built
 
@@ -19,7 +19,6 @@ arch + hyprland, nvim user. portfolio at **[ryandu.dev](https://ryandu.dev)**.
 
 ## find me
 
-- **portfolio:** [ryandu.dev](https://ryandu.dev)
 - **pissclient:** [pissware.lol](https://pissware.lol)
 - **mineux:** [mineux.com](https://mineux.com) · [source](https://github.com/secretnarwhal/MineUX)
 
